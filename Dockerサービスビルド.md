@@ -4,8 +4,8 @@
 
 # DockerComposeサービスの個別ビルド
 
-`/script/build.services`以下のshファイルを実行します。
-ファイル名がDockerDomposeサービス名として使用されますので、ファイル名は変更しないでください。
+`/script/build.services`以下のshファイルを実行します。  
+ファイル名をサービス名として処理内で使用するため、ファイル名は変更しないでください。
 
 ```sh
 # 実行例
