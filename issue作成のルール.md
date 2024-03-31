@@ -15,3 +15,4 @@
 # 本文
 
 追って作成。（テンプレ化）
+https://docs.github.com/ja/issues/tracking-your-work-with-issues/quickstart
